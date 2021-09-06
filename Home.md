@@ -1,8 +1,6 @@
 Welcome to the national-team-generator wiki!
 
-* [Plan](https://github.com/maxkarnold/national-team-generator/wiki/Plan)
-
-## Plan
+## Plan / Task List
 
 1. Create National Team Generator
     - [ ] Make it so only male first names are queried.
