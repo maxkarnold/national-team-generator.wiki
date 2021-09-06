@@ -1,3 +1,3 @@
 Welcome to the national-team-generator wiki!
 
-* [Plan](
+* [Plan](https://github.com/maxkarnold/national-team-generator/wiki/Plan)
