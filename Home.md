@@ -27,7 +27,7 @@ that explains different ways to grab random documents in Firestore.</p>
 <p>
 <ol> 
 <li>For each First Name and Last Name document, there is a randomNum field. This field is a map, not an array. This is important. It includes 5 randomly generated numbers. We are using the <em>random integer</em> version from the stackoverflow thread.</li>
-<li>The next step is the <em>wrap around</em> method.</li>
+<li>The next step is the <em>bi-directional</em> method.</li>
 <li>The next step is <em>rinse and repeat</em> method. Although, the <em>keep it coming</em> method should be looked into. </li>
 <li>As you could guess from the first step, we're using the <em>multi-random</em> method for ongoing randomness.</li>
 </ol>
