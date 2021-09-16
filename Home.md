@@ -15,6 +15,7 @@ Welcome to the national-team-generator wiki!
     - [ ] Player data then can be fetched with a load button with only one set of saved data at a time (for now)
     - [x] Create a page or section that allows you to load the team data.
     - [ ] This can be loaded instead of the generate team html and can be closed out of.
+1. Add attributes and elements from Football Manager to increase the details of the players.
 1. Create an interface that allows for drag-drop functionality so that allows for teams to be created. (Like Football Manager)
 1. Create a scoring system and leaderboard to judge the quality of teams created.
 1. Create a tournament that can be entered with a generated team that will be simulated like Football Manager.
