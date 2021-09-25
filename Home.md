@@ -25,8 +25,8 @@ Welcome to the national-team-generator wiki!
 1. Create a scoring system and leaderboard to judge the quality of teams created.
 1. Create a tournament that can be entered with a generated team that will be simulated like Football Manager.
 
-## Task List (Small changes to be made)
-
+## Task List
+> *** Small changes to be made ***
 - [ ] Update `getRating()` to allow for greater variation in club reputation and player ratings that is more realistic.
 - [ ] Update `getClub()` to allow for greater variation and realism.
 - [ ] Add more teams to `clubs.json` and add a nationality property.
