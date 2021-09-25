@@ -13,15 +13,14 @@ Welcome to the national-team-generator wiki!
     - [ ] Player data can be written to the user's document in a subcollection
     - [x] Player data then can be fetched with a load button with only one set of saved data at a time (for now)
     - [x] Create a page or section that allows you to load the team data.
-    - [ ] This can be loaded instead of the generate team HTML and can be closed out of.
 1. Add attributes and elements from Football Manager to increase the details of the players.
 1. Create an interface that allows for drag-drop functionality so that allows for teams to be created. (Like Football Manager)
-    - [ ] Create the pitch field and lineup names on the side.
+    - [x] Create the pitch field and lineup names on the side.
     - [ ] Create the functionality to allow players to be moved from:
-      - [ ] starters to bench position
-      - [ ] bench to starters position
+      - [x] starters to bench position
+      - [x] bench to starters position
       - [ ] starter to starter / bench to bench position
-    - [ ] When dragging, position compatibility should be highlighted.
+    - [x] When dragging, position compatibility should be highlighted.
     - [ ] UI/UX needs to be exceptional in order to be appealing.
 1. Create a scoring system and leaderboard to judge the quality of teams created.
 1. Create a tournament that can be entered with a generated team that will be simulated like Football Manager.
