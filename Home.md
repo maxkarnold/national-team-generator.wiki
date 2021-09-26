@@ -50,4 +50,4 @@ that explains different ways to grab random documents in Firestore.</p>
 
 ## Clubs
 Find information on how each player is assigned a club in this 
-[markdown file](src/app/data/clubs/help.md)
+[markdown file](https://github.com/maxkarnold/national-team-generator/blob/angular/src/app/data/clubs/help.md)
