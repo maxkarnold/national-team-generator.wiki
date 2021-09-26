@@ -47,3 +47,7 @@ that explains different ways to grab random documents in Firestore.</p>
 <li>As you could guess from the first step, we're using the <em>multi-random</em> method for ongoing randomness.</li>
 </ol>
 </p>
+
+## Clubs
+Find information on how each player is assigned a club in this 
+[markdown file](src/app/data/clubs/help.md)
