@@ -1,5 +1,5 @@
 # Tournament
-We establish a tournament mode which will simulate a tournament in a World Cup style.
+We establish a tournament mode that will simulate a tournament in a World Cup style.
 
 ## Table of Contents  
 * [Visual UI/UX](#visual)
@@ -16,7 +16,7 @@ We establish a tournament mode which will simulate a tournament in a World Cup s
 <a name="visual"/>
 
 # Visual UI/UX
-There should be a link at the top of the page that will say Tournament. A user will click on this and it will send them to the tournament page. On this tournament page there should only be a New Tournament button and a Load Tournament button if the user doesn't have any saved games.
+There should be a link at the top of the page that will say Tournament. A user will click on this and it will send them to the tournament page. On this tournament page, there should only be a New Tournament button and a Load Tournament button if the user doesn't have any saved games.
 > Insert picture here
 <a name="new-tournament"/>
 
@@ -55,7 +55,7 @@ This will display a general overview of the current status of the tournament.
 ### Lineup
 > Insert picture here
 
-The lineup tab will include the `pitchGridComponent` as a visual, but will be a Fantrax layout for mobile sized viewports. Users can edit their teams with this lineup editor using the 23 players in their roster. The players will have additional data on them in Tournament mode including:
+The lineup tab will include the `pitchGridComponent` as a visual but will be a Fantrax layout for mobile-sized viewports. Users can edit their teams with this lineup editor using the 23 players in their roster. The players will have additional data on them in Tournament mode including:
 * Fitness
 * Injury Status
 * Form
@@ -69,12 +69,12 @@ Click "Save Lineup Changes" to save the lineup.
 This will display:
 * Home Team v Away Team
 * Time and Date of match
-* Odds for result (W-D-L) or Actual Result score
+* Odds for the result (W-D-L) or Actual Result score
 * Shows Goal scorers and what time they scored those goals.
 
-When a result that is finished is clicked on you can see additional details:
+When a result that is finished is clicked on you can see additional details on the match result page:
 
-* Goal scorer, and assister
+* Goalscorer, and assister
 * Yellow Card
 * Red Card
 * Penalty scored
@@ -91,6 +91,8 @@ This will show all of the groups with the current results with the user team hig
 
 ### Bracket
 > Insert picture here
+
+This will show the bracket empty but will fill up as the teams secure spots from the group. Each match will either show the date or the result. If you click on a completed match/result it will take you to the match result page.
 
 
 
