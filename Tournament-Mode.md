@@ -60,9 +60,26 @@ The lineup tab will include the `pitchGridComponent` as a visual, but will be a 
 * Injury Status
 * Form
 
+Click "Save Lineup Changes" to save the lineup.
+
 
 ### Matches
 > Insert picture here
+
+This will display:
+* Home Team v Away Team
+* Time and Date of match
+
+* Odds for result (W-D-L) or Actual Result score
+* Goals: time of goal, type of goal, goal scorer, goal assister
+* Yellow Card
+* Red Card
+* Penalty scored
+* Penalty missed
+* VAR goal disallowed (foul, offside)
+* Penalty shootout
+
+If you click on a match it will show 
 
 ### Table
 > Insert picture here
