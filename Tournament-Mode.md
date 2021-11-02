@@ -69,23 +69,30 @@ Click "Save Lineup Changes" to save the lineup.
 This will display:
 * Home Team v Away Team
 * Time and Date of match
-
 * Odds for result (W-D-L) or Actual Result score
-* Goals: time of goal, type of goal, goal scorer, goal assister
+* Shows Goal scorers and what time they scored those goals.
+
+When a result that is finished is clicked on you can see additional details:
+
+* Goal scorer, and assister
 * Yellow Card
 * Red Card
 * Penalty scored
 * Penalty missed
 * VAR goal disallowed (foul, offside)
 * Penalty shootout
-
-If you click on a match it will show 
+* Player Ratings for both teams
+* Formation for both teams
 
 ### Table
 > Insert picture here
 
+This will show all of the groups with the current results with the user team highlighted. There will also be an indicator when a team has qualified from the group and/or has secured 1st/2nd.
+
 ### Bracket
 > Insert picture here
+
+
 
 # Code
 TBD
