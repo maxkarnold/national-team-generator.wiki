@@ -15,3 +15,10 @@ that explains different ways to grab random documents in Firestore.</p>
 ## Clubs
 Find information on how each player is assigned a club in this 
 [markdown file](https://github.com/maxkarnold/national-team-generator/blob/angular/src/app/data/clubs/help.md)
+
+## Name Resources
+* [Website with all the given / first names in the database](https://behindthename.com)
+* [Website with all the surnames / last names in the database](https://surnames.behindthename.com)
+* [Wikipedia article with naming conventions for different countries](https://en.wikipedia.org/wiki/Surnames_by_country)
+* [Look up all the ethnic groups/countries on this website for more naming convention details](https://www.familysearch.org/wiki/en/Azerbaijan_Personal_Names)
+
